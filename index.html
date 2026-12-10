@@ -1,74 +1,94 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pokémon</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f0f8ff;
-        }
-        .header {
-            text-align: center;
-            padding: 20px 0;
-            background-color: #007bff;
-            color: white;
-        }
-        .container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            padding: 20px;
-        }
-        .card {
-            border: 1px solid #ccc;
-            border-radius: 8px;
-            padding: 20px;
-            margin: 10px;
-            background-color: white;
-            width: 300px;
-        }
-        .card img {
-            width: 100%;
-            border-radius: 8px;
-        }
-        .card h2 {
-            margin-top: 10px;
-            text-align: center;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Delight</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+  }
+  .container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+  }
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  .menu-item {
+    width: 30%;
+    margin: 10px 0;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  .menu-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  .menu-item h2 {
+    margin-top: 10px;
+    font-size: 1.5em;
+    color: #333;
+  }
+  .menu-item p {
+    font-size: 0.9em;
+    color: #666;
+  }
+</style>
 </head>
 <body>
-    <div class="header">
-        <h1>Pokémon</h1>
+<div class="header">
+  <h1>Food Delight</h1>
+  <p>Explore the best in food</p>
+</div>
+<div class="container">
+  <div class="menu">
+    <div class="menu-item">
+      <img src="https://loremflickr.com/600/400/food,italian?lock=1" alt="Italian Food">
+      <h2>Italian Delight</h2>
+      <p>Experience the rich flavors of Italy with our delicious dishes.</p>
     </div>
-    <div class="container">
-        <div class="card">
-            <img src="https://loremflickr.com/300/200/pokemon?lock=1" alt="Pokémon">
-            <h2>Pikachu</h2>
-        </div>
-        <div class="card">
-            <img src="https://loremflickr.com/300/200/pokemon?lock=2" alt="Pokémon">
-            <h2>Eevee</h2>
-        </div>
-        <div class="card">
-            <img src="https://loremflickr.com/300/200/pokemon?lock=3" alt="Pokémon">
-            <h2>Charmander</h2>
-        </div>
-        <div class="card">
-            <img src="https://loremflickr.com/300/200/pokemon?lock=4" alt="Pokémon">
-            <h2>Bulbasaur</h2>
-        </div>
-        <div class="card">
-            <img src="https://loremflickr.com/300/200/pokemon?lock=5" alt="Pokémon">
-            <h2>Squirtle</h2>
-        </div>
+    <div class="menu-item">
+      <img src="https://loremflickr.com/600/400/food,american?lock=2" alt="American Food">
+      <h2>American Taste</h2>
+      <p>From burgers to hot dogs, we have something for everyone.</p>
     </div>
-    <script>
-        // Código JavaScript aquí (opcional)
-    </script>
+    <div class="menu-item">
+      <img src="https://loremflickr.com/600/400/food,japanese?lock=3" alt="Japanese Food">
+      <h2>Japanese Delight</h2>
+      <p>Savor the freshness and flavors of authentic Japanese cuisine.</p>
+    </div>
+    <div class="menu-item">
+      <img src="https://loremflickr.com/600/400/food,mexican?lock=4" alt="Mexican Food">
+      <h2>Mexican Flavor</h2>
+      <p>Explore the vibrant flavors of Mexico with our diverse menu.</p>
+    </div>
+    <div class="menu-item">
+      <img src="https://loremflickr.com/600/400/food,vietnamese?lock=5" alt="Vietnamese Food">
+      <h2>Vietnamese Cuisine</h2>
+      <p>Enjoy the simplicity and freshness of Vietnamese dishes.</p>
+    </div>
+    <div class="menu-item">
+      <img src="https://loremflickr.com/600/400/food,chinese?lock=6" alt="Chinese Food">
+      <h2>Chinese Delight</h2>
+      <p>Experience the rich history and flavors of Chinese cuisine.</p>
+    </div>
+  </div>
+</div>
 </body>
 </html>
